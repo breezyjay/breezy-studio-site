@@ -81,6 +81,7 @@ main.home { max-width: 960px; padding-top: 0; }
 .hero .lead { font-size: 1.12em; color: var(--sub); max-width: 34em; margin: 0; }
 .hero .lead-en { color: var(--sub); max-width: 34em; margin: 8px 0 0; font-size: .95em; }
 .hero .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+main.product .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
 
 .btn {
   display: inline-block; padding: 10px 18px; border-radius: 999px;
